@@ -76,6 +76,11 @@ I transform raw data into measurable business impact through analytics and intel
 ![AWS Glue](https://img.shields.io/badge/AWS_Glue-FF9900?style=for-the-badge)
 ![Glue DataBrew](https://img.shields.io/badge/DataBrew-FF9900?style=for-the-badge)
 ![AWS Athena](https://img.shields.io/badge/AWS_Athena-232F3E?style=for-the-badge)
+
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![OneLake](https://img.shields.io/badge/OneLake-4B0082?style=for-the-badge)
+![Delta Lake](https://img.shields.io/badge/Delta_Lake-0A84FF?style=for-the-badge)
+
 ![Databricks](https://img.shields.io/badge/Databricks-EF3E42?style=for-the-badge)
 ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 
@@ -95,8 +100,12 @@ I transform raw data into measurable business impact through analytics and intel
 
 ## 🤖 AI Tools
 
-![Claude](https://img.shields.io/badge/Claude_AI-black?style=for-the-badge)
-![OpenAI](https://img.shields.io/badge/OpenAI_Codex-412991?style=for-the-badge)
+![Claude AI](https://img.shields.io/badge/Claude_AI-black?style=for-the-badge)
+![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-412991?style=for-the-badge)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-181717?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_AI-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-00A67E?style=for-the-badge)
 
 ---
 
