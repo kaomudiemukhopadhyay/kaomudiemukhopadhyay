@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=DD2476&center=true&vCenter=true&width=1000&lines=Turning+Business+Data+into+Intelligent+Decisions;Engineer+to+Sales+Analyst+to+Data+Analyst+to+Data+Scientist;Machine+Learning+%7C+NLP+%7C+Generative+AI;IIIT+Bangalore+%C3%97+upGrad;M.S.+Data+Science+(LJMU);Always+Learning+Always+Building" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=DD2476&center=true&vCenter=true&width=1000&lines=Turning+Business+Data+into+Intelligent+Decisions;Engineer+to+Sales+Analyst+to+Data+Analyst+to+Data+Scientist;Machine+Learning+%7C+NLP+%7C+Generative+AI;IIIT+Bangalore+%C3%97+upGrad;MSc Data+Science+(LJMU);Always+Learning+Always+Building" />
 </p>
 
 <p align="center">
