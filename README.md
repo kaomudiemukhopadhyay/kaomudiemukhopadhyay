@@ -1,14 +1,15 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:FF512F,50:DD2476,100:24C6DC&height=260&section=header&text=Kaomudie%20Mukhopadhyay&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Data%20Scientist%20|%20AI%20|%20NLP%20|%20Analytics&descAlignY=64&descSize=18"/>
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:FF512F,50:DD2476,100:24C6DC&height=260&section=header&text=Kaomudie%20Mukhopadhyay&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Data%20Scientist%20%7C%20AI%20%7C%20NLP%20%7C%20Analytics&descAlignY=64&descSize=18"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=DD2476&center=true&vCenter=true&width=1000&lines=Turning+Business+Data+into+Intelligent+Decisions;Engineer+to+Sales+Analyst+to+Data+Analyst+to+Data+Scientist;Machine+Learning+%7C+NLP+%7C+Generative+AI;IIIT+Bangalore+%C3%97+upGrad;MSc Data+Science+(LJMU);Always+Learning+Always+Building" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=DD2476&center=true&vCenter=true&width=1000&lines=Transforming+Data+into+Business+Impact;Engineer+→+Sales+Analyst+→+Data+Analyst+→+Data+Scientist;Machine+Learning+%7C+NLP+%7C+Generative+AI;IIIT+Bangalore+×+upGrad;MSc+in+Data+Science+(LJMU);Always+Learning+%7C+Always+Building" />
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=kaomudiemukhopadhyay&label=PROFILE+VIEWS&color=DD2476&style=for-the-badge"/>
 </p>
+
 
 ---
 
